@@ -50,11 +50,13 @@
 
 <body>
   <div id="player"></div>
+  <p style="color: yellow;">JavaScript確認前</p>
   <div id="message">動画を読み込んでいます...</div>
 
   <script>
     const params = new URLSearchParams(window.location.search);
     const videoId = params.get("v");
+    document.querySelector("p").textContent = "JavaScript実行成功";
     const player = document.getElementById("player");
     const message = document.getElementById("message");
 
